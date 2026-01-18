@@ -77,7 +77,7 @@ def comparar_periodos(vendas_periodo1, vendas_periodo2, nome_periodo1="Período 
     relatorio.append(f"\n {nome_periodo2}")
     relatorio.append(f"   Vendas: {len(vendas_periodo2)}")
     relatorio.append(f"   Total: R$ {total2:,.2f}")
-    relatorio.append(f"   Média: R$ {media:,.2f}")
+    relatorio.append(f"   Média: R$ {media1:,.2f}")
 
     relatorio.append("\n COMPARAÇÃO:")
     relatorio.append(f"   Variação total: {variacao:+.1f}%")
