@@ -1,0 +1,6 @@
+Python 3.8 ou superior necessário
+Bibliotecas padrão utilizadas:
+- json: para processamento de dados
+- os: para manipulação de arquivos
+- sys: para configuração de paths
+- datetime: para datas (importa dinamicamente)
